@@ -476,7 +476,7 @@
         
         <!-- Your Name -->
 <div>
-    <label for="waName" class="block text-xs font-bold uppercase tracking-wider text-gray-200 mb-2">
+    <label for="waName" class="block text-xs font-bold uppercase tracking-wider text-white mb-2">
         Your Name
     </label>
     <input
@@ -484,20 +484,19 @@
         id="waName"
         required
         placeholder="John Doe"
-        class="w-full bg-transparent border-b border-gray-700 focus:border-[#19c5b6] py-2.5 text-white placeholder:text-gray-400 focus:outline-none transition-colors"
+        class="w-full bg-transparent border-b border-gray-600 focus:border-[#19c5b6] py-2.5 text-white placeholder:text-gray-300 [&::placeholder]:text-gray-300 focus:outline-none transition-colors"
     >
 </div>
 
 <!-- Service of Interest -->
 <div>
-    <label for="waService" class="block text-xs font-bold uppercase tracking-wider text-gray-200 mb-2">
+    <label for="waService" class="block text-xs font-bold uppercase tracking-wider text-white mb-2">
         Service of Interest
     </label>
     <select
         id="waService"
-        class="w-full bg-[#111111] border-b border-gray-700 focus:border-[#19c5b6] py-2.5 text-white focus:outline-none transition-colors"
+        class="w-full bg-[#111111] border-b border-gray-600 focus:border-[#19c5b6] py-2.5 text-white focus:outline-none transition-colors"
     >
-        <option value="" disabled selected class="text-gray-900">Select a service...</option>
                 <option value="Inquiries" class="text-gray-900">Inquiries</option>
                 <option value="Videography" class="text-gray-900">Videography</option>
                 <option value="Photography" class="text-gray-900">Photography</option>
@@ -509,7 +508,7 @@
 
 <!-- Project Details -->
 <div>
-    <label for="waMessage" class="block text-xs font-bold uppercase tracking-wider text-gray-200 mb-2">
+    <label for="waMessage" class="block text-xs font-bold uppercase tracking-wider text-white mb-2">
         Project Details
     </label>
     <textarea
@@ -517,9 +516,10 @@
         rows="4"
         required
         placeholder="Tell us a bit about your brand and what you want to achieve..."
-        class="w-full bg-transparent border-b border-gray-700 focus:border-[#19c5b6] py-2.5 text-white placeholder:text-gray-400 focus:outline-none transition-colors resize-none"
+        class="w-full bg-transparent border-b border-gray-600 focus:border-[#19c5b6] py-2.5 text-white placeholder:text-gray-300 [&::placeholder]:text-gray-300 focus:outline-none transition-colors resize-none"
     ></textarea>
 </div>
+
 
 
         <!-- Submit Button -->
